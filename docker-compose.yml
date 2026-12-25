@@ -1,0 +1,19 @@
+volumes:
+  oauth_data:
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - ./.env
+    environment:
+      NODE_ENV: production
+      MCP_TRANSPORT: http
+      PORT: 8080
+      HOST: 0.0.0.0
+    volumes:
+      - oauth_data:/data
+    # Loopback only: the reverse proxy on the host terminates TLS.
+    ports:
+      - "127.0.0.1:${HOST_PORT:-8085}:8080"

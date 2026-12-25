@@ -1,0 +1,27 @@
+{
+  "name": "Sentry MCP — connect your AI assistant to Sentry",
+  "short_name": "Sentry MCP",
+  "description": "Hosted Model Context Protocol server for self-hosted Sentry and sentry.io: issues, stack traces, events and releases.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "minimal-ui",
+  "background_color": "#0e1116",
+  "theme_color": "#6c5fc7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
